@@ -1,0 +1,16 @@
+agent-plugins-example-zh
+Copyright 2026 agent-plugins-example-zh contributors
+
+本项目是基于 Agent Plugins 规范的中文实践示范仓库，其结构与部分示例
+参考了以下上游项目：
+
+- Agent Plugins Specification
+  https://github.com/agentplugins/agent-plugins-spec
+  许可证：Apache-2.0（规范文本另含 CC-BY-4.0 成分，详见上游 LICENSES/）
+
+- Agent Plugins Example
+  https://github.com/agentplugins/agent-plugins-example
+  许可证：MIT
+
+本项目为独立的非官方实践项目。上游规范的语义未被修改；本仓库新增的
+examples、Skills、MCP 配置与文档均属于本项目的实践内容。
